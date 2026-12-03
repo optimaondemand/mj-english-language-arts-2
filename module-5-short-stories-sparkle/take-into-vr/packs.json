@@ -1,0 +1,352 @@
+{
+ "module": "Short Stories",
+ "note": "Week 1. Word signs and picture cards for the Take-into-VR bundle: the categories, terms, places and labels a class stands beside, sorts under or points to, and the seven Trail illustrations (AI-made, labelled). Every label is on the built lesson page, verbatim (make_packs.py checks it). No sentence or quotation from either story, no answers, no spoilers. A sign is carded once, in the first lesson that uses it. Picture cards are in the page's own letter order (Picture A to Picture G), so the file order does not give away the story order.",
+ "lessons": [
+  {
+   "page": "w1-lesson1-ship-trap-island.html",
+   "title": "Ship-Trap Island",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Spot the Irony",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Situational"
+      },
+      {
+       "type": "sign",
+       "label": "Dramatic"
+      },
+      {
+       "type": "sign",
+       "label": "Neither"
+      }
+     ]
+    },
+    {
+     "name": "Walk the Great Hall",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Great door"
+      },
+      {
+       "type": "sign",
+       "label": "Table"
+      },
+      {
+       "type": "sign",
+       "label": "Heads"
+      },
+      {
+       "type": "sign",
+       "label": "Windows to the sea"
+      }
+     ]
+    },
+    {
+     "name": "The Old Chart",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Charted"
+      },
+      {
+       "type": "sign",
+       "label": "Uncharted"
+      },
+      {
+       "type": "sign",
+       "label": "What it does to me"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-building-suspense.html",
+   "title": "Building Suspense",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Suspense",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "suspense"
+      },
+      {
+       "type": "sign",
+       "label": "pacing"
+      },
+      {
+       "type": "sign",
+       "label": "foreshadowing"
+      },
+      {
+       "type": "sign",
+       "label": "the knowledge gap"
+      }
+     ]
+    },
+    {
+     "name": "Allusion",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "allusion"
+      }
+     ]
+    },
+    {
+     "name": "The Pulse Line",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Jolt"
+      },
+      {
+       "type": "sign",
+       "label": "Stretch"
+      }
+     ]
+    },
+    {
+     "name": "The Trail",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Château"
+      },
+      {
+       "type": "sign",
+       "label": "Cove"
+      },
+      {
+       "type": "sign",
+       "label": "Ridge"
+      },
+      {
+       "type": "sign",
+       "label": "Swamp"
+      },
+      {
+       "type": "picture",
+       "img": "t3",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t5",
+       "label": "Picture B",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t7",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t1",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t6",
+       "label": "Picture E",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t2",
+       "label": "Picture F",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t4",
+       "label": "Picture G",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "title": "The Writer's Bench",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "The Signal Lamp",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Comma"
+      },
+      {
+       "type": "sign",
+       "label": "Dash"
+      },
+      {
+       "type": "sign",
+       "label": "Ellipsis"
+      },
+      {
+       "type": "sign",
+       "label": "Semicolon"
+      }
+     ]
+    },
+    {
+     "name": "The Ship’s Log",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In between"
+      }
+     ]
+    },
+    {
+     "name": "Root Branches",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "vid / vis"
+      },
+      {
+       "type": "sign",
+       "label": "sens / sent"
+      },
+      {
+       "type": "sign",
+       "label": "omni"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-twist.html",
+   "title": "The Twist",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Point of View",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "point of view"
+      },
+      {
+       "type": "sign",
+       "label": "third-person limited"
+      },
+      {
+       "type": "sign",
+       "label": "third-person omniscient"
+      }
+     ]
+    },
+    {
+     "name": "Inside or Outside?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Subjective"
+      },
+      {
+       "type": "sign",
+       "label": "Objective"
+      }
+     ]
+    },
+    {
+     "name": "Two Hosts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The general"
+      },
+      {
+       "type": "sign",
+       "label": "The landlady"
+      }
+     ]
+    },
+    {
+     "name": "The Writer’s Desk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Clue one"
+      },
+      {
+       "type": "sign",
+       "label": "Clue two"
+      },
+      {
+       "type": "sign",
+       "label": "The turn"
+      },
+      {
+       "type": "sign",
+       "label": "The truth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson5-write-your-story.html",
+   "title": "Write Your Story",
+   "week": 1,
+   "lesson": 5,
+   "activities": [
+    {
+     "name": "The Typewriter Page",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The opening"
+      },
+      {
+       "type": "sign",
+       "label": "The build"
+      },
+      {
+       "type": "sign",
+       "label": "The ending"
+      }
+     ]
+    },
+    {
+     "name": "The Ship’s Bells",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Bell 1 · Pace"
+      },
+      {
+       "type": "sign",
+       "label": "Bell 2 · Clue"
+      },
+      {
+       "type": "sign",
+       "label": "Bell 3 · Marks"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
