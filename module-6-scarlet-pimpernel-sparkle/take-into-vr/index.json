@@ -1,0 +1,1318 @@
+{
+ "version": 1,
+ "module": "The Scarlet Pimpernel",
+ "made": "2026-12-03",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-west-gate.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The West Gate",
+   "folder": "Week 1/Lesson 1 - The West Gate",
+   "combined": {
+    "path": "Week 1/Lesson 1 - The West Gate/Lesson 1 - all cards.pdf",
+    "bytes": 1034881
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/Warm-Up Historical Fiction/01 - Sign - historica.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/Warm-Up Historical Fiction/01 - Sign - historica.jpg",
+     "activity": "Warm-Up: Historical Fiction",
+     "label": "historical fiction",
+     "bytes": 19260
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/Warm-Up Historical Fiction/02 - Sign - Real.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/Warm-Up Historical Fiction/02 - Sign - Real.jpg",
+     "activity": "Warm-Up: Historical Fiction",
+     "label": "Real",
+     "bytes": 18956
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/Warm-Up Historical Fiction/03 - Sign - Invented.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/Warm-Up Historical Fiction/03 - Sign - Invented.jpg",
+     "activity": "Warm-Up: Historical Fiction",
+     "label": "Invented",
+     "bytes": 19656
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/The Wanted Bill/01 - Sign - The chapter says so.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/The Wanted Bill/01 - Sign - The chapter says so.jpg",
+     "activity": "The Wanted Bill",
+     "label": "The chapter says so",
+     "bytes": 18256
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/The Wanted Bill/02 - Sign - Only rumour or a gue.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/The Wanted Bill/02 - Sign - Only rumour or a gue.jpg",
+     "activity": "The Wanted Bill",
+     "label": "Only rumour or a guess",
+     "bytes": 19413
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/The Gate Book/01 - Picture A.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/The Gate Book/01 - Picture A.jpg",
+     "activity": "The Gate Book",
+     "label": "Picture A",
+     "bytes": 249350
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/The Gate Book/02 - Picture B.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/The Gate Book/02 - Picture B.jpg",
+     "activity": "The Gate Book",
+     "label": "Picture B",
+     "bytes": 210177
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/The Gate Book/03 - Picture C.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/The Gate Book/03 - Picture C.jpg",
+     "activity": "The Gate Book",
+     "label": "Picture C",
+     "bytes": 225815
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/The Gate Book/04 - Picture D.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/The Gate Book/04 - Picture D.jpg",
+     "activity": "The Gate Book",
+     "label": "Picture D",
+     "bytes": 206991
+    },
+    {
+     "path": "Week 1/Lesson 1 - The West Gate/The Gate Book/05 - Picture E.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The West Gate/The Gate Book/05 - Picture E.jpg",
+     "activity": "The Gate Book",
+     "label": "Picture E",
+     "bytes": 211579
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-fishermans-rest.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Fisherman's Rest",
+   "folder": "Week 1/Lesson 2 - The Fisherman's Rest",
+   "combined": {
+    "path": "Week 1/Lesson 2 - The Fisherman's Rest/Lesson 2 - all cards.pdf",
+    "bytes": 27165
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Warm-Up Mood/01 - Sign - mood.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Warm-Up Mood/01 - Sign - mood.jpg",
+     "activity": "Warm-Up: Mood",
+     "label": "mood",
+     "bytes": 18402
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Two Shores/01 - Sign - Paris the West Gat.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Two Shores/01 - Sign - Paris the West Gat.jpg",
+     "activity": "Two Shores",
+     "label": "Paris · the West Gate",
+     "bytes": 17436
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Two Shores/02 - Sign - Dover the coffee-r.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Two Shores/02 - Sign - Dover the coffee-r.jpg",
+     "activity": "Two Shores",
+     "label": "Dover · the coffee-room",
+     "bytes": 18116
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/01 - Sign - The Kitc.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/01 - Sign - The Kitc.jpg",
+     "activity": "Walk the Coffee-Room",
+     "label": "The Kitchen Door",
+     "bytes": 19232
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/02 - Sign - The Lead.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/02 - Sign - The Lead.jpg",
+     "activity": "Walk the Coffee-Room",
+     "label": "The Leaded Window",
+     "bytes": 19790
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/03 - Sign - The Dres.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/03 - Sign - The Dres.jpg",
+     "activity": "Walk the Coffee-Room",
+     "label": "The Dresser",
+     "bytes": 19228
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/04 - Sign - The Hear.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/04 - Sign - The Hear.jpg",
+     "activity": "Walk the Coffee-Room",
+     "label": "The Hearth",
+     "bytes": 18916
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/05 - Sign - The Domi.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Fisherman's Rest/Walk the Coffee-Room/05 - Sign - The Domi.jpg",
+     "activity": "Walk the Coffee-Room",
+     "label": "The Dominoes Table",
+     "bytes": 19563
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Bench",
+   "folder": "Week 1/Lesson 3 - The Writer's Bench",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Bench/Lesson 3 - all cards.pdf",
+    "bytes": 24166
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Bench/The Notice Board/01 - Sign - Active.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Bench/The Notice Board/01 - Sign - Active.jpg",
+     "activity": "The Notice Board",
+     "label": "Active",
+     "bytes": 19452
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Bench/The Notice Board/02 - Sign - Passive, doer.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Bench/The Notice Board/02 - Sign - Passive, doer.jpg",
+     "activity": "The Notice Board",
+     "label": "Passive, doer named",
+     "bytes": 20000
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Bench/The Notice Board/03 - Sign - Passive, doer.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Bench/The Notice Board/03 - Sign - Passive, doer.jpg",
+     "activity": "The Notice Board",
+     "label": "Passive, doer not named",
+     "bytes": 20012
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Bench/The Pace Rack/01 - Sign - Short jolt.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Bench/The Pace Rack/01 - Sign - Short jolt.jpg",
+     "activity": "The Pace Rack",
+     "label": "Short jolt",
+     "bytes": 18237
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Bench/The Pace Rack/02 - Sign - Long roll.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Bench/The Pace Rack/02 - Sign - Long roll.jpg",
+     "activity": "The Pace Rack",
+     "label": "Long roll",
+     "bytes": 18469
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-two-boasters.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Two Boasters",
+   "folder": "Week 1/Lesson 4 - Two Boasters",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Two Boasters/Lesson 4 - all cards.pdf",
+    "bytes": 22123
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Two Boasters/Warm-Up Parallel/01 - Sign - parallel.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Two Boasters/Warm-Up Parallel/01 - Sign - parallel.jpg",
+     "activity": "Warm-Up: Parallel",
+     "label": "parallel",
+     "bytes": 17838
+    },
+    {
+     "path": "Week 1/Lesson 4 - Two Boasters/Two Boasters/01 - Sign - Bibot.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Two Boasters/Two Boasters/01 - Sign - Bibot.jpg",
+     "activity": "Two Boasters",
+     "label": "Bibot",
+     "bytes": 17804
+    },
+    {
+     "path": "Week 1/Lesson 4 - Two Boasters/Two Boasters/02 - Sign - Jellyband.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Two Boasters/Two Boasters/02 - Sign - Jellyband.jpg",
+     "activity": "Two Boasters",
+     "label": "Jellyband",
+     "bytes": 18918
+    },
+    {
+     "path": "Week 1/Lesson 4 - Two Boasters/Two Boasters/03 - Sign - Both men.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Two Boasters/Two Boasters/03 - Sign - Both men.jpg",
+     "activity": "Two Boasters",
+     "label": "Both men",
+     "bytes": 17489
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-league-at-supper.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The League at Supper",
+   "folder": "Week 2/Lesson 1 - The League at Supper",
+   "combined": {
+    "path": "Week 2/Lesson 1 - The League at Supper/Lesson 1 - all cards.pdf",
+    "bytes": 905472
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/Motivation/01 - Sign - motivation.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/Motivation/01 - Sign - motivation.jpg",
+     "activity": "Motivation",
+     "label": "motivation",
+     "bytes": 17863
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/01 - Sign - Lord Antony.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/01 - Sign - Lord Antony.jpg",
+     "activity": "The Five Places",
+     "label": "Lord Antony",
+     "bytes": 18737
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/02 - Sign - the Comtesse.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/02 - Sign - the Comtesse.jpg",
+     "activity": "The Five Places",
+     "label": "the Comtesse",
+     "bytes": 17930
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/03 - Sign - Suzanne.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/03 - Sign - Suzanne.jpg",
+     "activity": "The Five Places",
+     "label": "Suzanne",
+     "bytes": 18602
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/04 - Sign - Sir Andrew.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/04 - Sign - Sir Andrew.jpg",
+     "activity": "The Five Places",
+     "label": "Sir Andrew",
+     "bytes": 18789
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/05 - Sign - the Vicomte.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/05 - Sign - the Vicomte.jpg",
+     "activity": "The Five Places",
+     "label": "the Vicomte",
+     "bytes": 17931
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/06 - Picture 1.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/06 - Picture 1.jpg",
+     "activity": "The Five Places",
+     "label": "Picture 1",
+     "bytes": 205587
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/07 - Picture 2.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/07 - Picture 2.jpg",
+     "activity": "The Five Places",
+     "label": "Picture 2",
+     "bytes": 160951
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/08 - Picture 3.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/08 - Picture 3.jpg",
+     "activity": "The Five Places",
+     "label": "Picture 3",
+     "bytes": 150899
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/09 - Picture 4.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/09 - Picture 4.jpg",
+     "activity": "The Five Places",
+     "label": "Picture 4",
+     "bytes": 153408
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/10 - Picture 5.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/10 - Picture 5.jpg",
+     "activity": "The Five Places",
+     "label": "Picture 5",
+     "bytes": 175467
+    },
+    {
+     "path": "Week 2/Lesson 1 - The League at Supper/The Five Places/11 - Picture 6.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The League at Supper/The Five Places/11 - Picture 6.jpg",
+     "activity": "The Five Places",
+     "label": "Picture 6",
+     "bytes": 146895
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-keen-observer.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Keen Observer",
+   "folder": "Week 2/Lesson 2 - The Keen Observer",
+   "combined": {
+    "path": "Week 2/Lesson 2 - The Keen Observer/Lesson 2 - all cards.pdf",
+    "bytes": 16597
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - The Keen Observer/Foil/01 - Sign - foil.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Keen Observer/Foil/01 - Sign - foil.jpg",
+     "activity": "Foil",
+     "label": "foil",
+     "bytes": 16597
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-the-writers-bench.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Bench",
+   "folder": "Week 2/Lesson 3 - The Writer's Bench",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Bench/Lesson 3 - all cards.pdf",
+    "bytes": 26022
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/01 - Sign - Tell.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/01 - Sign - Tell.jpg",
+     "activity": "The Bill of Fare",
+     "label": "TELL",
+     "bytes": 18574
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/02 - Sign - Ask.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/02 - Sign - Ask.jpg",
+     "activity": "The Bill of Fare",
+     "label": "ASK",
+     "bytes": 18936
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/03 - Sign - Order.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/03 - Sign - Order.jpg",
+     "activity": "The Bill of Fare",
+     "label": "ORDER",
+     "bytes": 18878
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/04 - Sign - Exclaim.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/04 - Sign - Exclaim.jpg",
+     "activity": "The Bill of Fare",
+     "label": "EXCLAIM",
+     "bytes": 19751
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/05 - Sign - Compound.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/05 - Sign - Compound.jpg",
+     "activity": "The Bill of Fare",
+     "label": "COMPOUND",
+     "bytes": 20199
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/06 - Sign - Complex.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/06 - Sign - Complex.jpg",
+     "activity": "The Bill of Fare",
+     "label": "COMPLEX",
+     "bytes": 19750
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/07 - Sign - One Clause, Tw.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Bench/The Bill of Fare/07 - Sign - One Clause, Tw.jpg",
+     "activity": "The Bill of Fare",
+     "label": "ONE CLAUSE, TWO VERBS",
+     "bytes": 20023
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-a-claim-about-a-character.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "A Claim About a Character",
+   "folder": "Week 2/Lesson 4 - A Claim About a Character",
+   "combined": {
+    "path": "Week 2/Lesson 4 - A Claim About a Character/Lesson 4 - all cards.pdf",
+    "bytes": 17433
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - A Claim About a Character/Persona/01 - Sign - persona.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - A Claim About a Character/Persona/01 - Sign - persona.jpg",
+     "activity": "Persona",
+     "label": "persona",
+     "bytes": 17433
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson5-naming-the-forms.html",
+   "week": 2,
+   "lesson": 5,
+   "title": "Naming the Forms",
+   "folder": "Week 2/Lesson 5 - Naming the Forms",
+   "combined": {
+    "path": "Week 2/Lesson 5 - Naming the Forms/Lesson 5 - all cards.pdf",
+    "bytes": 17625
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 5 - Naming the Forms/Two Patterns/01 - Sign - sonnet.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Naming the Forms/Two Patterns/01 - Sign - sonnet.jpg",
+     "activity": "Two Patterns",
+     "label": "sonnet",
+     "bytes": 17625
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-secret-orchard.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Secret Orchard",
+   "folder": "Week 3/Lesson 1 - The Secret Orchard",
+   "combined": {
+    "path": "Week 3/Lesson 1 - The Secret Orchard/Lesson 1 - all cards.pdf",
+    "bytes": 726488
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - The Secret Orchard/Backstory/01 - Sign - backstory.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - The Secret Orchard/Backstory/01 - Sign - backstory.jpg",
+     "activity": "Backstory",
+     "label": "backstory",
+     "bytes": 19107
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/01 - Picture A.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/01 - Picture A.jpg",
+     "activity": "The Spyglass on the Cliff",
+     "label": "Picture A",
+     "bytes": 166578
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/02 - Picture B.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/02 - Picture B.jpg",
+     "activity": "The Spyglass on the Cliff",
+     "label": "Picture B",
+     "bytes": 243208
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/03 - Picture C.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/03 - Picture C.jpg",
+     "activity": "The Spyglass on the Cliff",
+     "label": "Picture C",
+     "bytes": 172725
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/04 - Picture D.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - The Secret Orchard/The Spyglass on the Cli/04 - Picture D.jpg",
+     "activity": "The Spyglass on the Cliff",
+     "label": "Picture D",
+     "bytes": 202040
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-in-the-opera-box.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "In the Opera Box",
+   "folder": "Week 3/Lesson 2 - In the Opera Box",
+   "combined": {
+    "path": "Week 3/Lesson 2 - In the Opera Box/Lesson 2 - all cards.pdf",
+    "bytes": 26368
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - In the Opera Box/Dilemma/01 - Sign - dilemma.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - In the Opera Box/Dilemma/01 - Sign - dilemma.jpg",
+     "activity": "Dilemma",
+     "label": "dilemma",
+     "bytes": 18016
+    },
+    {
+     "path": "Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/01 - Sign - The Stage.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/01 - Sign - The Stage.jpg",
+     "activity": "Walk the Opera House",
+     "label": "The Stage",
+     "bytes": 18899
+    },
+    {
+     "path": "Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/02 - Sign - Lord Grenvil.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/02 - Sign - Lord Grenvil.jpg",
+     "activity": "Walk the Opera House",
+     "label": "Lord Grenville's Box",
+     "bytes": 20572
+    },
+    {
+     "path": "Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/03 - Sign - The Comtesse.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/03 - Sign - The Comtesse.jpg",
+     "activity": "Walk the Opera House",
+     "label": "The Comtesse's Box",
+     "bytes": 19711
+    },
+    {
+     "path": "Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/04 - Sign - Marguerite's.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/04 - Sign - Marguerite's.jpg",
+     "activity": "Walk the Opera House",
+     "label": "Marguerite's Box",
+     "bytes": 20726
+    },
+    {
+     "path": "Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/05 - Sign - The Box Door.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - In the Opera Box/Walk the Opera House/05 - Sign - The Box Door.jpg",
+     "activity": "Walk the Opera House",
+     "label": "The Box Door",
+     "bytes": 19600
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-scrap-of-paper.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Scrap of Paper",
+   "folder": "Week 4/Lesson 1 - The Scrap of Paper",
+   "combined": {
+    "path": "Week 4/Lesson 1 - The Scrap of Paper/Lesson 1 - all cards.pdf",
+    "bytes": 848292
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/Warm-Up Complication/01 - Sign - complicati.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/Warm-Up Complication/01 - Sign - complicati.jpg",
+     "activity": "Warm-Up: Complication",
+     "label": "complication",
+     "bytes": 18575
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/01 - Picture A.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/01 - Picture A.jpg",
+     "activity": "The Ball, Room by Room",
+     "label": "Picture A",
+     "bytes": 158532
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/02 - Picture B.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/02 - Picture B.jpg",
+     "activity": "The Ball, Room by Room",
+     "label": "Picture B",
+     "bytes": 205219
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/03 - Picture C.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/03 - Picture C.jpg",
+     "activity": "The Ball, Room by Room",
+     "label": "Picture C",
+     "bytes": 215067
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/04 - Picture D.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/04 - Picture D.jpg",
+     "activity": "The Ball, Room by Room",
+     "label": "Picture D",
+     "bytes": 173197
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/05 - Picture E.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Ball, Room by Room/05 - Picture E.jpg",
+     "activity": "The Ball, Room by Room",
+     "label": "Picture E",
+     "bytes": 168072
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/01 - Sign - Candle.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/01 - Sign - Candle.jpg",
+     "activity": "The Five-Armed Candelabra",
+     "label": "Candle 1",
+     "bytes": 20164
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/02 - Sign - Candle.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/02 - Sign - Candle.jpg",
+     "activity": "The Five-Armed Candelabra",
+     "label": "Candle 2",
+     "bytes": 20467
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/03 - Sign - Candle.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/03 - Sign - Candle.jpg",
+     "activity": "The Five-Armed Candelabra",
+     "label": "Candle 3",
+     "bytes": 20620
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/04 - Sign - Candle.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/04 - Sign - Candle.jpg",
+     "activity": "The Five-Armed Candelabra",
+     "label": "Candle 4",
+     "bytes": 20166
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/05 - Sign - Just th.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The Scrap of Paper/The Five-Armed Candelab/05 - Sign - Just th.jpg",
+     "activity": "The Five-Armed Candelabra",
+     "label": "Just the setting",
+     "bytes": 21001
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-one-oclock-precisely.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "One O'Clock Precisely",
+   "folder": "Week 4/Lesson 2 - One O'Clock Precisely",
+   "combined": {
+    "path": "Week 4/Lesson 2 - One O'Clock Precisely/Lesson 2 - all cards.pdf",
+    "bytes": 25100
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/01 - Sign - The Sta.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/01 - Sign - The Sta.jpg",
+     "activity": "Walk the Foreign Office",
+     "label": "The Stairhead",
+     "bytes": 19724
+    },
+    {
+     "path": "Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/02 - Sign - The Win.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/02 - Sign - The Win.jpg",
+     "activity": "Walk the Foreign Office",
+     "label": "The Window",
+     "bytes": 20222
+    },
+    {
+     "path": "Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/03 - Sign - The Can.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/03 - Sign - The Can.jpg",
+     "activity": "Walk the Foreign Office",
+     "label": "The Candelabra",
+     "bytes": 20060
+    },
+    {
+     "path": "Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/04 - Sign - The Clo.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/04 - Sign - The Clo.jpg",
+     "activity": "Walk the Foreign Office",
+     "label": "The Clock",
+     "bytes": 19353
+    },
+    {
+     "path": "Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/05 - Sign - The Sof.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/05 - Sign - The Sof.jpg",
+     "activity": "Walk the Foreign Office",
+     "label": "The Sofa",
+     "bytes": 19639
+    },
+    {
+     "path": "Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/06 - Sign - The Sta.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - One O'Clock Precisely/Walk the Foreign Off/06 - Sign - The Sta.jpg",
+     "activity": "Walk the Foreign Office",
+     "label": "The Stairs Down",
+     "bytes": 20158
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-hidden-hero.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Hidden Hero",
+   "folder": "Week 4/Lesson 4 - The Hidden Hero",
+   "combined": {
+    "path": "Week 4/Lesson 4 - The Hidden Hero/Lesson 4 - all cards.pdf",
+    "bytes": 19537
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - The Hidden Hero/Spot the Misdirection/01 - Sign - misdirection.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Hidden Hero/Spot the Misdirection/01 - Sign - misdirection.jpg",
+     "activity": "Spot the Misdirection",
+     "label": "misdirection",
+     "bytes": 18766
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Hidden Hero/Spot the Misdirection/02 - Sign - Not misdirec.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Hidden Hero/Spot the Misdirection/02 - Sign - Not misdirec.jpg",
+     "activity": "Spot the Misdirection",
+     "label": "Not misdirection",
+     "bytes": 18772
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-ring-in-the-study.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Ring in the Study",
+   "folder": "Week 5/Lesson 1 - The Ring in the Study",
+   "combined": {
+    "path": "Week 5/Lesson 1 - The Ring in the Study/Lesson 1 - all cards.pdf",
+    "bytes": 25429
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - The Ring in the Study/Today's Term Recogni/01 - Sign - recogni.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Ring in the Study/Today's Term Recogni/01 - Sign - recogni.jpg",
+     "activity": "Today's Term: Recognition",
+     "label": "recognition",
+     "bytes": 20373
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/01 - Sign - The doo.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/01 - Sign - The doo.jpg",
+     "activity": "Walk Sir Percy's Study",
+     "label": "The door",
+     "bytes": 19529
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/02 - Sign - The des.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/02 - Sign - The des.jpg",
+     "activity": "Walk Sir Percy's Study",
+     "label": "The desk",
+     "bytes": 19530
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/03 - Sign - The por.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/03 - Sign - The por.jpg",
+     "activity": "Walk Sir Percy's Study",
+     "label": "The portrait",
+     "bytes": 19163
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/04 - Sign - The map.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/04 - Sign - The map.jpg",
+     "activity": "Walk Sir Percy's Study",
+     "label": "The maps",
+     "bytes": 19159
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/05 - Sign - The rin.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Ring in the Study/Walk Sir Percy's Stu/05 - Sign - The rin.jpg",
+     "activity": "Walk Sir Percy's Study",
+     "label": "The ring",
+     "bytes": 19638
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-race-to-the-coast.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Race to the Coast",
+   "folder": "Week 5/Lesson 2 - The Race to the Coast",
+   "combined": {
+    "path": "Week 5/Lesson 2 - The Race to the Coast/Lesson 2 - all cards.pdf",
+    "bytes": 1151826
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - The Race to the Coast/Today's Term Indirec/01 - Sign - indirec.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Race to the Coast/Today's Term Indirec/01 - Sign - indirec.jpg",
+     "activity": "Today's Term: Indirect Characterization",
+     "label": "indirect characterization",
+     "bytes": 20972
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/01 - Picture A.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/01 - Picture A.jpg",
+     "activity": "The Coaching-Office Board",
+     "label": "Picture A",
+     "bytes": 208134
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/02 - Picture B.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/02 - Picture B.jpg",
+     "activity": "The Coaching-Office Board",
+     "label": "Picture B",
+     "bytes": 221530
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/03 - Picture C.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/03 - Picture C.jpg",
+     "activity": "The Coaching-Office Board",
+     "label": "Picture C",
+     "bytes": 173664
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/04 - Picture D.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/04 - Picture D.jpg",
+     "activity": "The Coaching-Office Board",
+     "label": "Picture D",
+     "bytes": 244349
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/05 - Picture E.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/05 - Picture E.jpg",
+     "activity": "The Coaching-Office Board",
+     "label": "Picture E",
+     "bytes": 216617
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/06 - Picture F.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Race to the Coast/The Coaching-Office/06 - Picture F.jpg",
+     "activity": "The Coaching-Office Board",
+     "label": "Picture F",
+     "bytes": 189450
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-the-writers-bench.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Bench",
+   "folder": "Week 5/Lesson 3 - The Writer's Bench",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's Bench/Lesson 3 - all cards.pdf",
+    "bytes": 19789
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Bench/Topic 1 Pronoun and Ant/01 - Sign - pronoun.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Bench/Topic 1 Pronoun and Ant/01 - Sign - pronoun.jpg",
+     "activity": "Topic 1: Pronoun and Antecedent",
+     "label": "pronoun",
+     "bytes": 19789
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-two-masks.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Two Masks",
+   "folder": "Week 5/Lesson 4 - Two Masks",
+   "combined": {
+    "path": "Week 5/Lesson 4 - Two Masks/Lesson 4 - all cards.pdf",
+    "bytes": 25014
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/01 - Sign - Percy The.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/01 - Sign - Percy The.jpg",
+     "activity": "Step 1: Lift the Masks and Sort",
+     "label": "PERCY: THE FOOL",
+     "bytes": 20638
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/02 - Sign - Marguerit.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/02 - Sign - Marguerit.jpg",
+     "activity": "Step 1: Lift the Masks and Sort",
+     "label": "MARGUERITE: SCORN",
+     "bytes": 20975
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/03 - Sign - Courage.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/03 - Sign - Courage.jpg",
+     "activity": "Step 1: Lift the Masks and Sort",
+     "label": "COURAGE",
+     "bytes": 20955
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/04 - Sign - Deception.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/04 - Sign - Deception.jpg",
+     "activity": "Step 1: Lift the Masks and Sort",
+     "label": "DECEPTION",
+     "bytes": 20219
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/05 - Sign - Both.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Masks/Step 1 Lift the Masks and Sort/05 - Sign - Both.jpg",
+     "activity": "Step 1: Lift the Masks and Sort",
+     "label": "BOTH",
+     "bytes": 20306
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-chat-gris.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Room at the Chat Gris",
+   "folder": "Week 6/Lesson 1 - The Room at the Chat Gris",
+   "combined": {
+    "path": "Week 6/Lesson 1 - The Room at the Chat Gris/Lesson 1 - all cards.pdf",
+    "bytes": 25333
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - The Room at the Chat Gris/Dramatic Irony/01 - Sign - dramatic.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Room at the Chat Gris/Dramatic Irony/01 - Sign - dramatic.jpg",
+     "activity": "Dramatic Irony",
+     "label": "dramatic irony",
+     "bytes": 19521
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/01 - Sign - The Doo.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/01 - Sign - The Doo.jpg",
+     "activity": "Walk the Chat Gris",
+     "label": "The Door",
+     "bytes": 18790
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/02 - Sign - The Lof.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/02 - Sign - The Lof.jpg",
+     "activity": "Walk the Chat Gris",
+     "label": "The Loft",
+     "bytes": 18765
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/03 - Sign - The Tab.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/03 - Sign - The Tab.jpg",
+     "activity": "Walk the Chat Gris",
+     "label": "The Table",
+     "bytes": 18799
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/04 - Sign - The Wal.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/04 - Sign - The Wal.jpg",
+     "activity": "Walk the Chat Gris",
+     "label": "The Wall",
+     "bytes": 18459
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/05 - Sign - The Hea.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Room at the Chat Gris/Walk the Chat Gr/05 - Sign - The Hea.jpg",
+     "activity": "Walk the Chat Gris",
+     "label": "The Hearth",
+     "bytes": 18462
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-the-eagle-and-the-fox.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "The Eagle and the Fox",
+   "folder": "Week 6/Lesson 2 - The Eagle and the Fox",
+   "combined": {
+    "path": "Week 6/Lesson 2 - The Eagle and the Fox/Lesson 2 - all cards.pdf",
+    "bytes": 781836
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/01 - Picture A.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/01 - Picture A.jpg",
+     "activity": "Through the Curtain",
+     "label": "Picture A",
+     "bytes": 143815
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/02 - Picture B.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/02 - Picture B.jpg",
+     "activity": "Through the Curtain",
+     "label": "Picture B",
+     "bytes": 154350
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/03 - Picture C.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/03 - Picture C.jpg",
+     "activity": "Through the Curtain",
+     "label": "Picture C",
+     "bytes": 147091
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/04 - Picture D.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/04 - Picture D.jpg",
+     "activity": "Through the Curtain",
+     "label": "Picture D",
+     "bytes": 149711
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/05 - Picture E.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/05 - Picture E.jpg",
+     "activity": "Through the Curtain",
+     "label": "Picture E",
+     "bytes": 128576
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/06 - Picture F.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/Through the Curtain/06 - Picture F.jpg",
+     "activity": "Through the Curtain",
+     "label": "Picture F",
+     "bytes": 155717
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/The Two Chairs/01 - Sign - The eagle's c.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/The Two Chairs/01 - Sign - The eagle's c.jpg",
+     "activity": "The Two Chairs",
+     "label": "The eagle's chair",
+     "bytes": 18707
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Eagle and the Fox/The Two Chairs/02 - Sign - The fox's cha.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - The Eagle and the Fox/The Two Chairs/02 - Sign - The fox's cha.jpg",
+     "activity": "The Two Chairs",
+     "label": "The fox's chair",
+     "bytes": 18998
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-mask-at-supper.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Mask at Supper",
+   "folder": "Week 6/Lesson 4 - The Mask at Supper",
+   "combined": {
+    "path": "Week 6/Lesson 4 - The Mask at Supper/Lesson 4 - all cards.pdf",
+    "bytes": 24953
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - The Mask at Supper/The Returning Thread/01 - Sign - motif.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Mask at Supper/The Returning Thread/01 - Sign - motif.jpg",
+     "activity": "The Returning Thread",
+     "label": "motif",
+     "bytes": 19150
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/01 - Sign - Chauvel.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/01 - Sign - Chauvel.jpg",
+     "activity": "The Soutane and the Lace",
+     "label": "Chauvelin: what the mask shows",
+     "bytes": 19879
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/02 - Sign - Chauvel.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/02 - Sign - Chauvel.jpg",
+     "activity": "The Soutane and the Lace",
+     "label": "Chauvelin: what is underneath",
+     "bytes": 20230
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/03 - Sign - Percy w.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/03 - Sign - Percy w.jpg",
+     "activity": "The Soutane and the Lace",
+     "label": "Percy: what the mask shows",
+     "bytes": 19639
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/04 - Sign - Percy w.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Mask at Supper/The Soutane and the Lac/04 - Sign - Percy w.jpg",
+     "activity": "The Soutane and the Lace",
+     "label": "Percy: what is underneath",
+     "bytes": 20368
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-coast-road-by-night.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "The Coast Road by Night",
+   "folder": "Week 7/Lesson 1 - The Coast Road by Night",
+   "combined": {
+    "path": "Week 7/Lesson 1 - The Coast Road by Night/Lesson 1 - all cards.pdf",
+    "bytes": 25146
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - The Coast Road by Night/The Road at Night/01 - Sign - pacing.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - The Coast Road by Night/The Road at Night/01 - Sign - pacing.jpg",
+     "activity": "The Road at Night",
+     "label": "pacing",
+     "bytes": 19128
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/01 - Sign - The doo.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/01 - Sign - The doo.jpg",
+     "activity": "Walk the Coast Road",
+     "label": "The door of the Chat Gris",
+     "bytes": 19428
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/02 - Sign - The stu.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/02 - Sign - The stu.jpg",
+     "activity": "Walk the Coast Road",
+     "label": "The stunted trees",
+     "bytes": 19157
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/03 - Sign - Where t.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/03 - Sign - Where t.jpg",
+     "activity": "Walk the Coast Road",
+     "label": "Where the riders stop",
+     "bytes": 18780
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/04 - Sign - The hed.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/04 - Sign - The hed.jpg",
+     "activity": "Walk the Coast Road",
+     "label": "The hedge and the dry ditch",
+     "bytes": 19733
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/05 - Sign - The cli.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - The Coast Road by Night/Walk the Coast Roa/05 - Sign - The cli.jpg",
+     "activity": "Walk the Coast Road",
+     "label": "The cliff edge in moonlight",
+     "bytes": 19578
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-who-has-changed.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Who Has Changed",
+   "folder": "Week 7/Lesson 2 - Who Has Changed",
+   "combined": {
+    "path": "Week 7/Lesson 2 - Who Has Changed/Lesson 2 - all cards.pdf",
+    "bytes": 913490
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - Who Has Changed/Static and Dynamic/01 - Sign - static characte.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Who Has Changed/Static and Dynamic/01 - Sign - static characte.jpg",
+     "activity": "Static and Dynamic",
+     "label": "static character",
+     "bytes": 18140
+    },
+    {
+     "path": "Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/01 - Picture A.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/01 - Picture A.jpg",
+     "activity": "By the Sergeant's Lantern",
+     "label": "Picture A",
+     "bytes": 236298
+    },
+    {
+     "path": "Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/02 - Picture B.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/02 - Picture B.jpg",
+     "activity": "By the Sergeant's Lantern",
+     "label": "Picture B",
+     "bytes": 196141
+    },
+    {
+     "path": "Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/03 - Picture C.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/03 - Picture C.jpg",
+     "activity": "By the Sergeant's Lantern",
+     "label": "Picture C",
+     "bytes": 237042
+    },
+    {
+     "path": "Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/04 - Picture D.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/04 - Picture D.jpg",
+     "activity": "By the Sergeant's Lantern",
+     "label": "Picture D",
+     "bytes": 203692
+    },
+    {
+     "path": "Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/05 - Picture E.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Who Has Changed/By the Sergeant's Lantern/05 - Picture E.jpg",
+     "activity": "By the Sergeant's Lantern",
+     "label": "Picture E",
+     "bytes": 119106
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-what-the-ending-argues.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "What the Ending Argues",
+   "folder": "Week 7/Lesson 4 - What the Ending Argues",
+   "combined": {
+    "path": "Week 7/Lesson 4 - What the Ending Argues/Lesson 4 - all cards.pdf",
+    "bytes": 17409
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 4 - What the Ending Argues/Reversal/01 - Sign - reversal.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - What the Ending Argues/Reversal/01 - Sign - reversal.jpg",
+     "activity": "Reversal",
+     "label": "reversal",
+     "bytes": 17409
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-build-your-case.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Build Your Case",
+   "folder": "Week 8/Lesson 1 - Build Your Case",
+   "combined": {
+    "path": "Week 8/Lesson 1 - Build Your Case/Lesson 1 - all cards.pdf",
+    "bytes": 25372
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/01 - Sign - An exquisite.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/01 - Sign - An exquisite.jpg",
+     "activity": "Walk the Long Gallery",
+     "label": "An exquisite of ’92",
+     "bytes": 21461
+    },
+    {
+     "path": "Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/02 - Sign - The accredit.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/02 - Sign - The accredit.jpg",
+     "activity": "Walk the Long Gallery",
+     "label": "The accredited agent",
+     "bytes": 19932
+    },
+    {
+     "path": "Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/03 - Sign - Richmond.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/03 - Sign - Richmond.jpg",
+     "activity": "Walk the Long Gallery",
+     "label": "Richmond",
+     "bytes": 19442
+    },
+    {
+     "path": "Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/04 - Sign - The Scarlet.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/04 - Sign - The Scarlet.jpg",
+     "activity": "Walk the Long Gallery",
+     "label": "The Scarlet Pimpernel",
+     "bytes": 19075
+    },
+    {
+     "path": "Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/05 - Sign - The eagle an.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Build Your Case/Walk the Long Gallery/05 - Sign - The eagle an.jpg",
+     "activity": "Walk the Long Gallery",
+     "label": "The eagle and the fox",
+     "bytes": 20749
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-answer-the-other-side.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Answer the Other Side",
+   "folder": "Week 8/Lesson 2 - Answer the Other Side",
+   "combined": {
+    "path": "Week 8/Lesson 2 - Answer the Other Side/Lesson 2 - all cards.pdf",
+    "bytes": 22389
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - Answer the Other Side/Counterargument/01 - Sign - The Other Si.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Answer the Other Side/Counterargument/01 - Sign - The Other Si.jpg",
+     "activity": "Counterargument",
+     "label": "THE OTHER SIDE",
+     "bytes": 19884
+    },
+    {
+     "path": "Week 8/Lesson 2 - Answer the Other Side/Counterargument/02 - Sign - One Could Ar.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Answer the Other Side/Counterargument/02 - Sign - One Could Ar.jpg",
+     "activity": "Counterargument",
+     "label": "ONE COULD ARGUE",
+     "bytes": 19384
+    },
+    {
+     "path": "Week 8/Lesson 2 - Answer the Other Side/Counterargument/03 - Sign - It Is True T.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Answer the Other Side/Counterargument/03 - Sign - It Is True T.jpg",
+     "activity": "Counterargument",
+     "label": "IT IS TRUE THAT",
+     "bytes": 19563
+    },
+    {
+     "path": "Week 8/Lesson 2 - Answer the Other Side/Counterargument/04 - Sign - Even So.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Answer the Other Side/Counterargument/04 - Sign - Even So.jpg",
+     "activity": "Counterargument",
+     "label": "EVEN SO",
+     "bytes": 19328
+    }
+   ]
+  }
+ ]
+}

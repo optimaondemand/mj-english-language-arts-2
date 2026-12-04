@@ -1,0 +1,1069 @@
+{
+ "module": "The Scarlet Pimpernel",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-west-gate.html",
+   "title": "The West Gate",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Warm-Up: Historical Fiction",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "historical fiction"
+      },
+      {
+       "type": "sign",
+       "label": "Real"
+      },
+      {
+       "type": "sign",
+       "label": "Invented"
+      }
+     ]
+    },
+    {
+     "name": "The Wanted Bill",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The chapter says so"
+      },
+      {
+       "type": "sign",
+       "label": "Only rumour or a guess"
+      }
+     ]
+    },
+    {
+     "name": "The Gate Book",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "gb2",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb4",
+       "label": "Picture B",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb1",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb5",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb3",
+       "label": "Picture E",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-fishermans-rest.html",
+   "title": "The Fisherman's Rest",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Warm-Up: Mood",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "mood"
+      }
+     ]
+    },
+    {
+     "name": "Two Shores",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Paris · the West Gate"
+      },
+      {
+       "type": "sign",
+       "label": "Dover · the coffee-room"
+      }
+     ]
+    },
+    {
+     "name": "Walk the Coffee-Room",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Kitchen Door"
+      },
+      {
+       "type": "sign",
+       "label": "The Leaded Window"
+      },
+      {
+       "type": "sign",
+       "label": "The Dresser"
+      },
+      {
+       "type": "sign",
+       "label": "The Hearth"
+      },
+      {
+       "type": "sign",
+       "label": "The Dominoes Table"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "title": "The Writer's Bench",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "The Notice Board",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Active"
+      },
+      {
+       "type": "sign",
+       "label": "Passive, doer named"
+      },
+      {
+       "type": "sign",
+       "label": "Passive, doer not named"
+      }
+     ]
+    },
+    {
+     "name": "The Pace Rack",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Short jolt"
+      },
+      {
+       "type": "sign",
+       "label": "Long roll"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-two-boasters.html",
+   "title": "Two Boasters",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Warm-Up: Parallel",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "parallel"
+      }
+     ]
+    },
+    {
+     "name": "Two Boasters",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Bibot"
+      },
+      {
+       "type": "sign",
+       "label": "Jellyband"
+      },
+      {
+       "type": "sign",
+       "label": "Both men"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-league-at-supper.html",
+   "title": "The League at Supper",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Motivation",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "motivation"
+      }
+     ]
+    },
+    {
+     "name": "The Five Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Lord Antony"
+      },
+      {
+       "type": "sign",
+       "label": "the Comtesse"
+      },
+      {
+       "type": "sign",
+       "label": "Suzanne"
+      },
+      {
+       "type": "sign",
+       "label": "Sir Andrew"
+      },
+      {
+       "type": "sign",
+       "label": "the Vicomte"
+      },
+      {
+       "type": "picture",
+       "img": "t1",
+       "label": "Picture 1",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t2",
+       "label": "Picture 2",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t3",
+       "label": "Picture 3",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t4",
+       "label": "Picture 4",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t5",
+       "label": "Picture 5",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t6",
+       "label": "Picture 6",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-keen-observer.html",
+   "title": "The Keen Observer",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Foil",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "foil"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-the-writers-bench.html",
+   "title": "The Writer's Bench",
+   "week": 2,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "The Bill of Fare",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "TELL"
+      },
+      {
+       "type": "sign",
+       "label": "ASK"
+      },
+      {
+       "type": "sign",
+       "label": "ORDER"
+      },
+      {
+       "type": "sign",
+       "label": "EXCLAIM"
+      },
+      {
+       "type": "sign",
+       "label": "COMPOUND"
+      },
+      {
+       "type": "sign",
+       "label": "COMPLEX"
+      },
+      {
+       "type": "sign",
+       "label": "ONE CLAUSE, TWO VERBS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-a-claim-about-a-character.html",
+   "title": "A Claim About a Character",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Persona",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "persona"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson5-naming-the-forms.html",
+   "title": "Naming the Forms",
+   "week": 2,
+   "lesson": 5,
+   "activities": [
+    {
+     "name": "Two Patterns",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "sonnet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-secret-orchard.html",
+   "title": "The Secret Orchard",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Backstory",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "backstory"
+      }
+     ]
+    },
+    {
+     "name": "The Spyglass on the Cliff",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "t3",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t1",
+       "label": "Picture B",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t4",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t2",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-in-the-opera-box.html",
+   "title": "In the Opera Box",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Dilemma",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "dilemma"
+      }
+     ]
+    },
+    {
+     "name": "Walk the Opera House",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Stage"
+      },
+      {
+       "type": "sign",
+       "label": "Lord Grenville's Box"
+      },
+      {
+       "type": "sign",
+       "label": "The Comtesse's Box"
+      },
+      {
+       "type": "sign",
+       "label": "Marguerite's Box"
+      },
+      {
+       "type": "sign",
+       "label": "The Box Door"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-scrap-of-paper.html",
+   "title": "The Scrap of Paper",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Warm-Up: Complication",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "complication"
+      }
+     ]
+    },
+    {
+     "name": "The Ball, Room by Room",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "gb3",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb5",
+       "label": "Picture B",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb1",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb4",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb2",
+       "label": "Picture E",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    },
+    {
+     "name": "The Five-Armed Candelabra",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Candle 1"
+      },
+      {
+       "type": "sign",
+       "label": "Candle 2"
+      },
+      {
+       "type": "sign",
+       "label": "Candle 3"
+      },
+      {
+       "type": "sign",
+       "label": "Candle 4"
+      },
+      {
+       "type": "sign",
+       "label": "Just the setting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-one-oclock-precisely.html",
+   "title": "One O'Clock Precisely",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Walk the Foreign Office",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Stairhead"
+      },
+      {
+       "type": "sign",
+       "label": "The Window"
+      },
+      {
+       "type": "sign",
+       "label": "The Candelabra"
+      },
+      {
+       "type": "sign",
+       "label": "The Clock"
+      },
+      {
+       "type": "sign",
+       "label": "The Sofa"
+      },
+      {
+       "type": "sign",
+       "label": "The Stairs Down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-hidden-hero.html",
+   "title": "The Hidden Hero",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Spot the Misdirection",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "misdirection"
+      },
+      {
+       "type": "sign",
+       "label": "Not misdirection"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-ring-in-the-study.html",
+   "title": "The Ring in the Study",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Today's Term: Recognition",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "recognition"
+      }
+     ]
+    },
+    {
+     "name": "Walk Sir Percy's Study",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "sign",
+       "label": "The desk"
+      },
+      {
+       "type": "sign",
+       "label": "The portrait"
+      },
+      {
+       "type": "sign",
+       "label": "The maps"
+      },
+      {
+       "type": "sign",
+       "label": "The ring"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-race-to-the-coast.html",
+   "title": "The Race to the Coast",
+   "week": 5,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Today's Term: Indirect Characterization",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "indirect characterization"
+      }
+     ]
+    },
+    {
+     "name": "The Coaching-Office Board",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "t4",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI.",
+       "neutral": true
+      },
+      {
+       "type": "picture",
+       "img": "t3",
+       "label": "Picture B",
+       "credit": "Illustrations made with AI.",
+       "neutral": true
+      },
+      {
+       "type": "picture",
+       "img": "t6",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI.",
+       "neutral": true
+      },
+      {
+       "type": "picture",
+       "img": "t1",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI.",
+       "neutral": true
+      },
+      {
+       "type": "picture",
+       "img": "t5",
+       "label": "Picture E",
+       "credit": "Illustrations made with AI.",
+       "neutral": true
+      },
+      {
+       "type": "picture",
+       "img": "t2",
+       "label": "Picture F",
+       "credit": "Illustrations made with AI.",
+       "neutral": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-the-writers-bench.html",
+   "title": "The Writer's Bench",
+   "week": 5,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Topic 1: Pronoun and Antecedent",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "pronoun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-two-masks.html",
+   "title": "Two Masks",
+   "week": 5,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Step 1: Lift the Masks and Sort",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "PERCY: THE FOOL"
+      },
+      {
+       "type": "sign",
+       "label": "MARGUERITE: SCORN"
+      },
+      {
+       "type": "sign",
+       "label": "COURAGE"
+      },
+      {
+       "type": "sign",
+       "label": "DECEPTION"
+      },
+      {
+       "type": "sign",
+       "label": "BOTH"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-chat-gris.html",
+   "title": "The Room at the Chat Gris",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Dramatic Irony",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "dramatic irony"
+      }
+     ]
+    },
+    {
+     "name": "Walk the Chat Gris",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Door"
+      },
+      {
+       "type": "sign",
+       "label": "The Loft"
+      },
+      {
+       "type": "sign",
+       "label": "The Table"
+      },
+      {
+       "type": "sign",
+       "label": "The Wall"
+      },
+      {
+       "type": "sign",
+       "label": "The Hearth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-the-eagle-and-the-fox.html",
+   "title": "The Eagle and the Fox",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Through the Curtain",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "gb3",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb5",
+       "label": "Picture B",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb1",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb6",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb2",
+       "label": "Picture E",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "gb4",
+       "label": "Picture F",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    },
+    {
+     "name": "The Two Chairs",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The eagle's chair"
+      },
+      {
+       "type": "sign",
+       "label": "The fox's chair"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-mask-at-supper.html",
+   "title": "The Mask at Supper",
+   "week": 6,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Returning Thread",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "motif"
+      }
+     ]
+    },
+    {
+     "name": "The Soutane and the Lace",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chauvelin: what the mask shows"
+      },
+      {
+       "type": "sign",
+       "label": "Chauvelin: what is underneath"
+      },
+      {
+       "type": "sign",
+       "label": "Percy: what the mask shows"
+      },
+      {
+       "type": "sign",
+       "label": "Percy: what is underneath"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-coast-road-by-night.html",
+   "title": "The Coast Road by Night",
+   "week": 7,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Road at Night",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "pacing"
+      }
+     ]
+    },
+    {
+     "name": "Walk the Coast Road",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The door of the Chat Gris"
+      },
+      {
+       "type": "sign",
+       "label": "The stunted trees"
+      },
+      {
+       "type": "sign",
+       "label": "Where the riders stop"
+      },
+      {
+       "type": "sign",
+       "label": "The hedge and the dry ditch"
+      },
+      {
+       "type": "sign",
+       "label": "The cliff edge in moonlight"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-who-has-changed.html",
+   "title": "Who Has Changed",
+   "week": 7,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Static and Dynamic",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "static character"
+      }
+     ]
+    },
+    {
+     "name": "By the Sergeant's Lantern",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ltA",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "ltB",
+       "label": "Picture B",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "ltC",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "ltD",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "ltE",
+       "label": "Picture E",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-what-the-ending-argues.html",
+   "title": "What the Ending Argues",
+   "week": 7,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Reversal",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "reversal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-build-your-case.html",
+   "title": "Build Your Case",
+   "week": 8,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Walk the Long Gallery",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "An exquisite of ’92"
+      },
+      {
+       "type": "sign",
+       "label": "The accredited agent"
+      },
+      {
+       "type": "sign",
+       "label": "Richmond"
+      },
+      {
+       "type": "sign",
+       "label": "The Scarlet Pimpernel"
+      },
+      {
+       "type": "sign",
+       "label": "The eagle and the fox"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-answer-the-other-side.html",
+   "title": "Answer the Other Side",
+   "week": 8,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Counterargument",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "THE OTHER SIDE"
+      },
+      {
+       "type": "sign",
+       "label": "ONE COULD ARGUE"
+      },
+      {
+       "type": "sign",
+       "label": "IT IS TRUE THAT"
+      },
+      {
+       "type": "sign",
+       "label": "EVEN SO"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
